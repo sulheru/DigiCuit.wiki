@@ -30,3 +30,4 @@ Tanto el `Rendering` como el `Schema` utilizan el prototipo `componentImage()`. 
             // Objeto macro. Genera un gráfico con una macro de comandos.
             this.DrawMacro = new drawMacro();
         }
+
