@@ -1,0 +1,1 @@
+El `Renderer` es un objeto muy dinámico que en un primer momento puede asustar. Pero que no cunda el pánico, este tutorial explica sus bases y como navegar por sus múltiples objetos. 
