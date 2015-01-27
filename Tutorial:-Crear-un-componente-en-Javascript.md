@@ -54,7 +54,8 @@ Antes de crear un objeto _component_ deberíamos repasar las partes de este _pro
             this.plugs.add(1, 1, 1, new DirectCurent());
             this.plugs.add(1, 2, 2, new DirectCurent());
             this.run = function () {
-                // esta función por ejemplo copia el objeto DirectCurrent() del plugs[0] al plugs[1].
+                // Esta función por ejemplo copia el objeto DirectCurrent() 
+                // del plugs[0] al plugs[1] tal y como ocurriria en un cable.
                 this.plugs[1].DC = this.plugs[0].DC;
             }
         }
