@@ -4,7 +4,7 @@ Tanto el `Rendering` como el `Schema` utilizan el prototipo `componentImage()`. 
 
         function componentImage() {
             // Ruta relativa o completa del archivo de imagen a usar
-            this.ComponentImage = "ImageDirectory.png";
+            this.imageFile = "ImageDirectory.png";
 
             // Desplazamiento de la esquina superior izquierda en pixels con relación a la cuadricula
             this.GraphicShifting = {"X": 8, "Y": 0};
